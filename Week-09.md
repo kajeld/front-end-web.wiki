@@ -1,6 +1,6 @@
 # Week 09 Field Notes 
 
-[Background Character Quiz](
+[Background Character Quiz](https://github.com/kajeld/front-end-web/tree/0ca288bc1ad9873d84fde7c138314ba0dfef746b/Week%2009/homework)
 
 For this project, I wanted to make something playful and a little absurd, but still give people a result that felt connected to their answers. In our in-class exercise, I liked the idea of making a questionnaire with random questions and giving people an actual result. This felt like a more guided version of that idea, using different background characters as the possible outcomes.
 
