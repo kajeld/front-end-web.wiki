@@ -1,0 +1,5 @@
+# Field Notes 
+
+For this project, I used the Crayola color API to create a website where users can search for a color and see the background change to match it. One challenge was figuring out how to take the information coming from the API and make it work with the autocomplete feature, especially making sure the suggestions matched what the user was typing. I also had to think about what information was actually worth displaying. I decided to keep it simple and focus on the color name and its visual representation rather than showing all the data available. It was interesting to realize that even though I wasn't creating the color information myself, I still had a lot of control over how people interacted with it and experienced it.
+
+[Crayola Project](https://github.com/kajeld/front-end-web/tree/69ab9c43d17ecce22b11a8f44abefff75417ec6d/Week%2010/crayolaColors)
